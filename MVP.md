@@ -20,7 +20,7 @@
 * Users will be able to upload their own art/photos
 * Will be able to include attributes like titles,description,etc.
 
-## 5. Likes, Comments, Follows (3 days)
+## 5. Likes, Follows (2 days)
 
 * Users will be able to like and comment other artworks
 * Users will be able to follow other artists
@@ -32,7 +32,9 @@
 ## 7. README (0.5 days)
 
 
-# Other possible MVPS
+# Other possible MVPS.
+
+##Commenting
 
 ## Searching Artist/Art
 
