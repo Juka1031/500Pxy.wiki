@@ -54,14 +54,12 @@
 |--------------|----------|-----------------------|
 | `id`         | integer  | not null, primary key |
 | `user_id`    | integer  | not null, foreign key |
-| `author_id`  | integer  | not null, foreign key |
 | `created_at` | datetime | not null              |
 | `updated_at` | datetime | not null              |
 
 
-* index on `[:author_id, :user_id], unique: true`
+
 * `user_id` references `user`
-* `author_id` references `user`
 
 ## `Gallery`
 
