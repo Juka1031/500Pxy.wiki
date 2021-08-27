@@ -22,7 +22,7 @@
 * `DELETE api/session` log out
 
 ### `gallery`
-* `GET /api/users/:user_id/gallery each individual will have their own gallery which will include their own images as well as a liked gallery
+* `GET /api/users/:user_id/gallery` each individual will have their own gallery which will include their own images as well as a liked gallery
 
 ### `follows`
 * `POST /api/users/:user_id/follows` follow user
