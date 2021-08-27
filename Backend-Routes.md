@@ -1,0 +1,26 @@
+# Backend Routes
+
+## HTML
+
+* `GET / StaticPagesController#root`
+
+## API Endpoints
+### `users`
+
+*`GET /api/users/:id` user homepage, includes links to profile, galleries, follows
+*`POST /api/users` new user signup
+
+### `images`
+
+*`GET /api/images/:id` page of the image which includes number of likes, title, description
+*`POST /api/images` uploads a new image
+*`PATCH /api/images/:id` allows editing of title, description
+`DELETE /api/images/:id` deletes an image and removes them from other users liked image gallery
+
+###`session`
+* `POST /api/session` log in redirect to user homepage
+* `DELETE api/session` log out
+
+###`likes`
+
+
