@@ -69,6 +69,7 @@ entities: {
                 id: 2,
                 owner_id: 2,
             },
+    }
     ui: {
         modal: true/false
     },
