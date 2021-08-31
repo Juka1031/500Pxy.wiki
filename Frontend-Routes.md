@@ -5,6 +5,11 @@
 * `login header`
 * `discover page`
 - multiple components (What makes us different, resource hub, editor's choice, etc.)
+`/login`
+* `login form`
+`/signup`
+* `signup form`
+
 
 ## If logged in
 
@@ -25,7 +30,7 @@
 * `Top images`
 * `Top galleries`
 
-`/photos/photo_id
+`/photos/photo_id`
 * `image`
 * `uploader`
 * `title`
@@ -36,6 +41,20 @@
 * `follow button`
 * `comments` (if I get to this)
 
+`/galleries/gallery_id`
+
+* `title`
+* `uploaded date`
+* `description`
+* `uploader`
+* `bunch of images`
+
+`logout`
+* `redirect to splash`
+
+## Modals
+
+*settings
 
 
 
