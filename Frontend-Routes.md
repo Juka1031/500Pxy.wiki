@@ -57,7 +57,7 @@
 
 ## Modals
 
-*settings
+* settings
 
 
 
