@@ -24,6 +24,9 @@
 * `Photos`
 * `My Gallery`
 
+`/upload
+* `Upload page
+
 ## Either
 
 `/discover`
@@ -49,7 +52,7 @@
 * `uploader`
 * `bunch of images`
 
-`logout`
+`/logout`
 * `redirect to splash`
 
 ## Modals
