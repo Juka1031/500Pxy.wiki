@@ -18,7 +18,7 @@
 * `Top photos`
 * `Random galleries`
 
-`/user/:user_Id`
+`/user/user_Id`
 * `Profile Image`
 * `Bio`
 * `Photos`
