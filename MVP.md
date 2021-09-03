@@ -8,38 +8,42 @@
 ## 2. User Signup/Login & Demo User (2 days)
 
 * Be able to create/login/logout users.
-* Upon login of an existing user, takes them to their profile page.
-* Demo users will not be able to upload images
+* Upon login of an existing user, takes them to the splash page.
 
-## 3. Profile (1 days)
+## 3. Galleries(Feed) (2 days)
+* Users will have their own galleries (their own artworks/photos if they have any)
+* Users will also have a feed/gallery of artwork/artists they are following
+* Users can delete/remove their galleries
 
-* Users homepage will contain certain data like "Joined Date", "Uploads", "Likes", etc.
-* Users can add/update details like biography
 
 ## 4. Uploads (2 days)
 
 * Users will be able to upload their own art/photos
 * Users will also be able to remove/delete their photos
-* Will be able to include attributes like titles,description,etc.
+* Will be able to include attributes like titles,description to the photos.
 
 ## 5. Likes, Follows (2 days)
 
 * Users will be able to like and comment other artworks
 * Users will be able to follow other artists
 
-## 6. Galleries(Feed) (2 days)
-* Users will have their own galleries (their own artworks/photos if they have any)
-* Users will also have a feed/gallery of artwork/artists they are following
-* Users can delete/remove their galleries
+
+
+## 6. Profile (1 days)
+
+* Users profile will contain certain data like "Joined Date", "Uploads", "Likes", etc.
+* Users can add/update details like biography
 
 ## 7. README (0.5 days)
 
 
 # Other possible MVPS.
 
-##Commenting
+## Commenting
+* Should be able to leave comments on artworks
 
-## Searching Artist/Art
+## Searching Artist/Art, adding tags to artwork
 
-## Private messaging
+* Should be able to search for a particular artist, or art based upon tags
+
 
