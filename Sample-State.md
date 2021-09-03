@@ -70,7 +70,7 @@ entities: {
                 ownerId: 2
             },
         }
-    }
+    },
     ui: {
         modal: true/false
     },
