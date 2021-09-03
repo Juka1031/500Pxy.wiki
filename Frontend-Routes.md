@@ -27,7 +27,7 @@
 * `My Gallery`
 
 `/upload`
-* Upload page
+* `Upload page`
 
 ## Either
 
