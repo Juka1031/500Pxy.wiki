@@ -1,74 +1,77 @@
 # Database Schema
 
-## `Users`
+## `users`
 
-| column name      | datatype | details                   |
-|------------------|----------|---------------------------|
-| `id`             | integer  | not null, primary key     |
-| `username`       | string   | not null, indexed, unique |
-| `email`          | string   | not null, indexed, unique |
-| `birthday`       | integer  |                           |
-| `age`            | integer  | not null                  |
-| `password_digest`| string   | not null                  |
-| `session_token`  | string   | not null, indexed, unique |
-| `created_at`     | datetime | not null                  |
-| `updated_at`     | datetime | not null                  |
+| **column name**  | **datatype** | **details**               |
+|------------------|--------------|---------------------------|
+| `id`             | integer      | not null, primary key     |
+| `username`       | string       | not null, indexed, unique |
+| `email`          | string       | not null, indexed, unique |
+| `birthday`       | integer      |                           |
+| `age`            | integer      | not null                  |
+| `password_digest`| string       | not null                  |
+| `session_token`  | string       | not null, indexed, unique |
+| `created_at`     | datetime     | not null                  |
+| `updated_at`     | datetime     | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-
-
-
-## `Images`
-
-| column name   | datatype | detail                |
-|---------------|----------|-----------------------|
-| `id`          | integer  | not null, primary key |
-| `title`       | string   | not null              |
-| `description` | string   |                       |
-| `author_id`   | integer  | not null, foreign key |
-| `created_at`  | datetime | not null              |
-| `updated_at`  | datetime | not null              |
-
-* `author_id` references `user`
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 
-## `Likes`
 
-| column name  | datatype | detail                |
-|--------------|----------|-----------------------|
-| `id`         | integer  | not null, primary key |
-| `user_id`    | integer  | not null, foreign key |
-| `image_id`   | integer  | not null, foreign key |
-| `created_at` | datetime | not null              |
-| `updated_at` | datatime | not null              |
+## `images`
+
+| **column name **  |**datatype**| **detail  **                   |
+|-------------------|------------|--------------------------------|
+| `id`              | integer    | not null, primary key          |
+| `title`           | string     | not null                       |
+| `description`     | string     |                                |
+| `gallery_id`      | integer    |                                |
+| `uploader_id`     | integer    | not null, foreign key, indexed |
+| `created_at`      | datetime   | not null                       |
+| `updated_at`      | datetime   | not null                       |
+
+* `uploader_id` references `user` in user table
+
+
+## `likes`
+
+| **column name**  | **datatype** | **detail**            |
+|------------------|--------------|-----------------------|
+| `id`             | integer      | not null, primary key |
+| `liker_id`       | integer      | not null, foreign key |
+| `image_id`       | integer      | not null, foreign key |
+| `created_at`     | datetime     | not null              |
+| `updated_at`     | datatime     | not null              |
 
 * index on `[:photo_id, :user_id], unique: true`
-* `user_id` references `user`
-* `image_id` references `image`
+* `user_id` references `user` in user table
+* `image_id` references `image` in image table
 
-## `Follows`
+## `follows`
 
-| column name  | datatype | detail                |
-|--------------|----------|-----------------------|
-| `id`         | integer  | not null, primary key |
-| `follower_id`| integer  | not null, foreign key |
-| `followed_id`| integer  | not null, foreign key |
-| `created_at` | datetime | not null              |
-| `updated_at` | datetime | not null              |
+| **column name**  | **datatype** | **detail**            |
+|------------------|--------------|-----------------------|
+| `id`             | integer      | not null, primary key |
+| `follower_id`    | integer      | not null, foreign key |
+| `uploader_id`    | integer      | not null, foreign key |
+| `created_at`     | datetime     | not null              |
+| `updated_at`     | datetime     | not null              |
 
 
 
-* `user_id` references `user`
+* `uploader_id, follower_id` references `user` in user table
 
-## `Gallery`
+## `galleries`
 
-| column name  | datatype | detail                |
-|--------------|----------|-----------------------|
-| `id`         | integer  | not null,primary key  |
-| `user_id`    | integer  | not null, foreign key |
-| `created_at` | datetime | not null              |
-| `updated_at` | datetime | not null              |
+| **column name**  | **datatype** | **detail**            |
+|------------------|--------------|-----------------------|
+| `id`             | integer      | not null,primary key  |
+| `title`          | string       | not null              |
+| `description`    | string       | not null              |
+| `user_id`        | integer      | not null, foreign key |
+| `created_at`     | datetime     | not null              |
+| `updated_at`     | datetime     | not null              |
 
-* `user_id` references `user`
+* `user_id` references `user` in user table
