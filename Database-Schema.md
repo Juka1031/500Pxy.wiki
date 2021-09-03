@@ -40,14 +40,14 @@
 | **column_name**  | **datatype** | **detail**            |
 |------------------|--------------|-----------------------|
 | `id`             | integer      | not null, primary key |
-| `liker_id`       | integer      | not null, foreign key |
-| `image_id`       | integer      | not null, foreign key |
+| `liked_id`       | integer      | not null, foreign key |
+| `liked_type`     | string       | not null, foreign key |
 | `created_at`     | datetime     | not null              |
 | `updated_at`     | datatime     | not null              |
 
 * index on `[:photo_id, :user_id], unique: true`
-* `user_id` references `user` in user table
-* `image_id` references `image` in image table
+* `liked_id` can reference a `image` or `gallery`
+* `liked_type` will be a string on "image" or "gallery" as a polymorphic association where a user can like
 
 ## `follows`
 
