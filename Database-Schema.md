@@ -2,7 +2,7 @@
 
 ## `users`
 
-| **column name**  | **datatype** | **details**               |
+| **column_name**  | **datatype** | **details**               |
 |------------------|--------------|---------------------------|
 | `id`             | integer      | not null, primary key     |
 | `username`       | string       | not null, indexed, unique |
@@ -22,7 +22,7 @@
 
 ## `images`
 
-| **column name **  |**datatype**| **detail  **                   |
+| **column_name **  |**datatype**| **detail  **                   |
 |-------------------|------------|--------------------------------|
 | `id`              | integer    | not null, primary key          |
 | `title`           | string     | not null                       |
@@ -37,7 +37,7 @@
 
 ## `likes`
 
-| **column name**  | **datatype** | **detail**            |
+| **column_name**  | **datatype** | **detail**            |
 |------------------|--------------|-----------------------|
 | `id`             | integer      | not null, primary key |
 | `liker_id`       | integer      | not null, foreign key |
@@ -51,7 +51,7 @@
 
 ## `follows`
 
-| **column name**  | **datatype** | **detail**            |
+| **column_name**  | **datatype** | **detail**            |
 |------------------|--------------|-----------------------|
 | `id`             | integer      | not null, primary key |
 | `follower_id`    | integer      | not null, foreign key |
@@ -65,7 +65,7 @@
 
 ## `galleries`
 
-| **column name**  | **datatype** | **detail**            |
+| **column_name**  | **datatype** | **detail**            |
 |------------------|--------------|-----------------------|
 | `id`             | integer      | not null,primary key  |
 | `title`          | string       | not null              |
