@@ -27,47 +27,47 @@ entities: {
         images: {
             1: {
                 id: 1,
-                author_id: 2,
+                authorId: 2,
                 title: "Glory"
                 description : "Gloria"
-                created_at: 1/1/2021
+                createdAt: 1/1/2021
             },
             2: {
                 id: 2,
-                author_id: 3,
+                authorId: 3,
                 title: "Honor, Hard work, Success"
-                created_at: 2/1/2021
+                createdAt: 2/1/2021
             },
             3: {
                 id: 2,
-                author_id: 3,
+                authorId: 3,
                 title: "Honor, Hard work, Success"
-                created_at: 1/1/2021
+                createdAt: 1/1/2021
             }
         follows: {
             1: {
                 id: 1,
-                follower_id: 1,
-                followed_id: 2
+                followerId: 1,
+                followedId: 2
             },
             2: {
                 id: 2,
-                follower_id: 1,
-                followed_id: 3
+                followerId: 1,
+                followedId: 3
             },
             3: {
                 id: 3,
-                follower_id: 3,
-                followed_id: 1
+                followerId: 3,
+                followedId: 1
             }
         galleries: {
             1: {
                 id: 1,
-                owner_id: 1,
+                ownerId: 1,
             },
             2: {
                 id: 2,
-                owner_id: 2,
+                ownerId: 2,
             },
         }
     }
