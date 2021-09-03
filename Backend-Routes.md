@@ -17,6 +17,11 @@
 * `PATCH /api/images/:id` allows editing of title, description
 * `DELETE /api/images/:id` deletes an image and removes them from other users liked image gallery
 
+### `likes`
+
+* `POST /api/images/:id/like` likes an image
+* `DELETE /api/images/:id/like` unlike an image
+
 ### `session`
 * `POST /api/session` log in redirect to user homepage
 * `DELETE api/session` log out
