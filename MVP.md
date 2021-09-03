@@ -14,6 +14,7 @@
 ## 3. Profile (1 days)
 
 * Users homepage will contain certain data like "Joined Date", "Uploads", "Likes", etc.
+* Users can add/update details like biography
 
 ## 4. Uploads (2 days)
 
