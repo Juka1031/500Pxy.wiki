@@ -23,7 +23,7 @@
 * `DELETE /api/images/:id/like` unlike an image
 
 ### `session`
-* `POST /api/session` log in redirect to user homepage
+* `POST /api/session` logs in a user
 * `DELETE api/session` log out
 
 ### `gallery`
