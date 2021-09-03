@@ -4,21 +4,21 @@ entities: {
         users: {
             1: {
                 id: 1,
-                username: richyrich
+                username: "richyrich"
                 email: "lol@gmail.com",
                 birthday: 1/1/1995
                 age:26
                 joined: "Jan 1st, 2020"
             2: {
                 id: 2,
-                username: cindyrella
+                username: "cindyrella"
                 email: "disney@gmail.com",
                 age:36
                 joined: "Feb 31st, 2019"
             },
             3: {
                 id: 3,
-                username: thepooh
+                username: "thepooh"
                 email: "aamilne@gmail.com",
                 birthday: 3/1/1997
                 age:24
