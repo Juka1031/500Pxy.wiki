@@ -9,6 +9,7 @@ entities: {
                 birthday: 1/1/1995,
                 age:26,
                 joined: "Jan 1st, 2020"
+            },
             2: {
                 id: 2,
                 username: "cindyrella",
@@ -24,6 +25,7 @@ entities: {
                 age:24,
                 joined: "Dec 1st, 2020"
             },
+        },
         images: {
             1: {
                 id: 1,
@@ -44,6 +46,7 @@ entities: {
                 title: "Honor, Hard work, Success",
                 createdAt: 1/1/2021
             },
+        },
         follows: {
             1: {
                 id: 1,
@@ -60,6 +63,7 @@ entities: {
                 followerId: 3,
                 followedId: 1
             },
+        },
         galleries: {
             1: {
                 id: 1,
@@ -81,5 +85,6 @@ entities: {
         login: ["Wrong Username/Password combination"],
         signup: ["Username taken, Password too short"]
     }
-},
+}
+
 ```
