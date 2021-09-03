@@ -16,7 +16,6 @@
 ## If logged in
 
 `/home`
-* `Home Feed`
 * `Top photos`
 * `Random galleries`
 
@@ -31,28 +30,32 @@
 
 ## Either
 
-`/discover`
-* `Top images`
-* `Top galleries`
+`/popular`
+   * `ImageIndex`
+      * `ImageIndexItem`
+
+`/gallery`
+   * `GalleryIndex`
+      * `GalleryIndexItem`
 
 `/photos/:photoId`
-* `image`
-* `uploader`
-* `title`
-* `description`
-* `likes`
-* `tags`(?)
-* `score`(?)
-* `follow button`
-* `comments` (if I get to this)
+   * `image`
+   * `uploader`
+   * `title`
+   * `description`
+   * `likes`
+   * `tags`(?)
+   * `score`(?)
+   * `follow button`
+   * `comments` (if I get to this)
 
 `/galleries/:galleryId`
 
-* `title`
-* `uploaded date`
-* `description`
-* `uploader`
-* `bunch of images`
+   * `title`
+   * `uploaded date`
+   * `description`
+   * `uploader`
+   * `bunch of images`
 
 `/logout`
 * `redirect to splash`
