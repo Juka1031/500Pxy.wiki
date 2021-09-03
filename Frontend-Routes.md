@@ -18,7 +18,7 @@
 * `Top photos`
 * `Random galleries`
 
-`/user/user_Id`
+`/user/:userId`
 * `Profile Image`
 * `Bio`
 * `Photos`
@@ -33,7 +33,7 @@
 * `Top images`
 * `Top galleries`
 
-`/photos/photo_id`
+`/photos/:photoId`
 * `image`
 * `uploader`
 * `title`
@@ -44,7 +44,7 @@
 * `follow button`
 * `comments` (if I get to this)
 
-`/galleries/gallery_id`
+`/galleries/:galleryId`
 
 * `title`
 * `uploaded date`
