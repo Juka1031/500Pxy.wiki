@@ -19,6 +19,7 @@
 ## 4. Uploads (2 days)
 
 * Users will be able to upload their own art/photos
+* Users will also be able to remove/delete their photos
 * Will be able to include attributes like titles,description,etc.
 
 ## 5. Likes, Follows (2 days)
@@ -29,6 +30,7 @@
 ## 6. Galleries(Feed) (2 days)
 * Users will have their own galleries (their own artworks/photos if they have any)
 * Users will also have a feed/gallery of artwork/artists they are following
+* Users can delete/remove their galleries
 
 ## 7. README (0.5 days)
 
