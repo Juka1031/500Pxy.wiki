@@ -23,7 +23,7 @@ entities: {
                 birthday: 3/1/1997
                 age:24
                 joined: "Dec 1st, 2020"
-            }
+            },
         images: {
             1: {
                 id: 1,
@@ -43,7 +43,7 @@ entities: {
                 authorId: 3,
                 title: "Honor, Hard work, Success"
                 createdAt: 1/1/2021
-            }
+            },
         follows: {
             1: {
                 id: 1,
@@ -59,7 +59,7 @@ entities: {
                 id: 3,
                 followerId: 3,
                 followedId: 1
-            }
+            },
         galleries: {
             1: {
                 id: 1,
