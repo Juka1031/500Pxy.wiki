@@ -1,5 +1,5 @@
 ```js
-
+{
 entities: {
         users: {
             1: {
@@ -76,6 +76,10 @@ entities: {
     },
     session: {
         currentUser: 1,
+    },
+    errors: {
+        login: ["Wrong Username/Password combination"],
+        signup: ["Username taken, Password too short"]
     }
-
+}
 ```
