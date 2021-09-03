@@ -4,44 +4,44 @@ entities: {
         users: {
             1: {
                 id: 1,
-                username: "richyrich"
+                username: "richyrich",
                 email: "lol@gmail.com",
-                birthday: 1/1/1995
-                age:26
+                birthday: 1/1/1995,
+                age:26,
                 joined: "Jan 1st, 2020"
             2: {
                 id: 2,
-                username: "cindyrella"
+                username: "cindyrella",
                 email: "disney@gmail.com",
-                age:36
+                age:36,
                 joined: "Feb 31st, 2019"
             },
             3: {
                 id: 3,
-                username: "thepooh"
+                username: "thepooh",
                 email: "aamilne@gmail.com",
-                birthday: 3/1/1997
-                age:24
+                birthday: 3/1/1997,
+                age:24,
                 joined: "Dec 1st, 2020"
             },
         images: {
             1: {
                 id: 1,
                 authorId: 2,
-                title: "Glory"
-                description : "Gloria"
+                title: "Glory",
+                description : "Gloria",
                 createdAt: 1/1/2021
             },
             2: {
                 id: 2,
                 authorId: 3,
-                title: "Honor, Hard work, Success"
+                title: "Honor, Hard work, Success",
                 createdAt: 2/1/2021
             },
             3: {
                 id: 2,
                 authorId: 3,
-                title: "Honor, Hard work, Success"
+                title: "Honor, Hard work, Success",
                 createdAt: 1/1/2021
             },
         follows: {
@@ -67,7 +67,7 @@ entities: {
             },
             2: {
                 id: 2,
-                ownerId: 2,
+                ownerId: 2
             },
         }
     }
