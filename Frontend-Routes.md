@@ -2,13 +2,13 @@
 
 `/`
 * `splash`
-* `login header`
-* `discover page`
-- multiple components (What makes us different, resource hub, editor's choice, etc.)
+   * `login header`
+   * `discover page`
+   - multiple components (What makes us different, resource hub, editor's choice, etc.)
 `/login`
-* `login form`
+   * `login form`
 `/signup`
-* `signup form`
+   * `signup form`
 
 
 ## If logged in
