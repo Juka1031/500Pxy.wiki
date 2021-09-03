@@ -2,8 +2,8 @@
 
 `/`
 * `splash`
-   * `login header`
-   * `discover`
+   * `Login header`
+   * `Discover`
    - multiple components (What makes us different, resource hub, editor's choice, etc.)
 
 `/login`
